@@ -19,6 +19,16 @@ bun run dev       # 启动 CLI
 bun run version   # 验证版本
 ```
 
+日常维护建议先看 [开发与维护说明](./docs/development.md)。
+
+常用命令：
+
+```bash
+bun run check          # 统一自检：运行时 + 认证状态
+bun run check:runtime  # 只验证源码入口是否能启动
+bun run check:auth     # 只验证当前认证环境
+```
+
 ---
 
 ## 从源码中发现的 7 大隐藏功能

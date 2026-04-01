@@ -29,6 +29,11 @@ bun run check:runtime  # 只验证源码入口是否能启动
 bun run check:auth     # 只验证当前认证环境
 ```
 
+补充文档：
+
+- [开发与维护说明](./docs/development.md)
+- [Claude Code 封号机制深度探查报告](./docs/08-ban-report.md)
+
 ---
 
 ## 从源码中发现的 7 大隐藏功能
